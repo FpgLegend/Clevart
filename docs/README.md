@@ -10,3 +10,5 @@ These project files describe the CpE 494 prototype and its design decisions. The
 | Prototype and testing | [Model 6 operating manual](testing/Clevart_Model_6_Operating_Manual.docx), [proof-of-concept plan](testing/Clevart_PoC_Plan.pdf), and [app screenshots](testing/screenshots/) and [progress report](testing/Clevart_PoC_Progress.pdf) |
 
 The [Model 6 application](../app/model-6/) includes the source, APK, build instructions, and Git bundle.
+
+The [application archive](../archive/app/) contains earlier starter and prototype packages.
