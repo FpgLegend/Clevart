@@ -1,0 +1,209 @@
+<div id="clevart-model5" class="cv5" lang="en" dir="ltr">
+  <header class="cv-header">
+    <div class="cv-brand"><span class="cv-mark" aria-hidden="true"><svg viewBox="0 0 36 36" width="30" height="30" fill="none"><path d="M6 9h5l4.1 14.5h13.1l3-10.2H13" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="m19 9 5-4 5 4M24 5v8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="28" r="2.2" fill="currentColor"/><circle cx="27" cy="28" r="2.2" fill="currentColor"/></svg></span><div class="cv-wordmark">Clevart<span class="cv-brand-dot">.</span><small data-copy="model">Model 6</small></div></div>
+    <div class="cv-header-center"><span class="cv-header-label" data-copy="workspace">CART WORKSPACE</span><span id="cv5-feed" class="cv-feed-badge"></span></div>
+    <div class="cv-header-actions"><button class="cv-lab-toggle" id="cv5-lab-toggle" type="button" data-action="lab-toggle" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v7L4 19a1.2 1.2 0 0 0 1 2h14a1.2 1.2 0 0 0 1-2l-6-9V3M7.5 16h9"/></svg><span id="cv5-lab-label" data-copy="labTools">Lab tools</span></button><button class="cv-lang" id="cv5-language" type="button" data-action="language" lang="ar">العربية</button></div>
+  </header>
+  <div class="cv-shell">
+    <nav class="cv-workspaces" id="cv5-workspaces" aria-label="Workspaces">
+      <button type="button" data-action="workspace" data-workspace="shop" aria-pressed="true" data-copy="customerTab">Customer</button>
+      <button type="button" data-action="workspace" data-workspace="driver" aria-pressed="false" data-copy="driverTab">Delivery driver</button>
+      <button type="button" data-action="workspace" data-workspace="simulator" aria-pressed="false" data-copy="simTab">Simulator</button>
+    </nav>
+    <section class="cv-welcome" id="cv5-welcome">
+      <div class="cv-welcome-copy"><span class="cv-kicker" data-copy="welcomeKicker">SMARTER SHOPPING  /  ONBOARD GUIDANCE</span><h1 data-copy="welcome">A better way around the store.</h1><p data-copy="welcomeDesc">Build your list. Follow the best route. Find everything in one trip.</p></div>
+      <div class="cv-welcome-right"><span class="cv-offline"><span class="cv-dot"></span><span data-copy="offline">Offline ready</span></span><span class="cv-dataset-label" id="cv5-dataset-label"></span><span class="cv-prototype" data-copy="prototype">University lab prototype · positioning simulated</span></div>
+    </section>
+  <nav class="cv-mobile-nav" aria-label="Shopping screens">
+    <button class="cv-tab" type="button" data-action="panel" data-panel="shop" aria-pressed="true"><span class="cv-tab-icon cv-browse-icon" aria-hidden="true"></span><span data-copy="shopTab">Shop</span></button>
+    <button class="cv-tab" type="button" data-action="panel" data-panel="list" aria-pressed="false"><span class="cv-tab-icon cv-list-icon" aria-hidden="true"></span><span data-copy="listTab">My list</span><span class="cv-tab-count" id="cv5-tab-count">0</span></button>
+    <button class="cv-tab" type="button" data-action="panel" data-panel="map" aria-pressed="false"><span class="cv-tab-icon cv-location-pin" aria-hidden="true"></span><span data-copy="mapTab">Map</span></button>
+  </nav>
+  <main class="cv-grid" id="cv5-grid" data-panel="shop" data-workspace="shop">
+    <section class="cv-card cv-catalogue" id="cv5-shop" aria-labelledby="cv5-find-title">
+      <div class="cv-heading"><div><span class="cv-section-kicker" data-copy="section01">01 / EXPLORE</span><h2 id="cv5-find-title" tabindex="-1" data-copy="heading">Find groceries</h2><p class="cv-muted" data-copy="demoPrices">Sample products and prices in KWD</p></div></div>
+      <form class="cv-search-form" id="cv5-search-form" autocomplete="off" role="search">
+        <span class="cv-magnify" aria-hidden="true"></span><input type="search" id="cv5-search" aria-labelledby="cv5-find-title" placeholder="Search for milk, rice, fruit…" enterkeyhint="search" maxlength="80" dir="auto">
+        <button class="cv-clear" id="cv5-clear" type="button" data-action="clear-search" aria-label="Clear search" hidden>×</button>
+      </form>
+      <div class="cv-filters" id="cv5-filters" aria-label="Store sections"></div>
+      <div class="cv-food-filters">
+        <label class="cv-select-label"><span data-copy="category">Category</span><select id="cv5-category"></select></label>
+        <details id="cv5-food-options" class="cv-food-options">
+          <summary><span data-copy="foodOptions">Diet &amp; allergens</span><span id="cv5-active-food-count" hidden></span></summary>
+          <label class="cv-select-label"><span data-copy="diet">Diet</span><select id="cv5-diet"></select></label>
+          <fieldset><legend data-copy="avoidAllergens">Hide foods with selected allergens</legend><div id="cv5-allergens" class="cv-allergens"></div></fieldset>
+          <p id="cv5-food-note" class="cv-food-note"></p>
+          <button class="cv-button cv-quiet" type="button" data-action="clear-food" data-copy="clearFood">Clear food filters</button>
+        </details>
+      </div>
+      <div class="cv-result-head"><div><h2 data-copy="catalogue">Products</h2><span class="cv-muted" id="cv5-result-count"></span></div><button class="cv-button cv-quiet cv-sample-quick" type="button" data-action="sample" id="cv5-sample" data-copy="sample">Load sample list</button></div>
+      <div class="cv-products" id="cv5-products"></div>
+      <div class="cv-shop-footer">
+        <button class="cv-button cv-primary cv-mobile-only" type="button" data-action="panel" data-panel="list"><span data-copy="viewList">View my list</span><strong id="cv5-shop-count">0</strong></button>
+      </div>
+    </section>
+    <section class="cv-card cv-guide" id="cv5-guide" aria-labelledby="cv5-guide-title">
+      <div class="cv-witness" id="cv5-witness" hidden><div><strong>LIVE TEST WITNESS</strong><small id="cv5-witness-case">Preparing test</small></div><button class="cv-button cv-warning" type="button" data-lab-action="cancel">Cancel</button></div>
+      <div class="cv-heading"><div><span class="cv-section-kicker" data-copy="section02">02 / NAVIGATE</span><h2 id="cv5-guide-title" tabindex="-1" data-copy="guide">Your route</h2><p class="cv-muted" id="cv5-map-caption"></p></div><span class="cv-status" id="cv5-status" role="status"></span></div>
+      <div class="cv-location-tile">
+        <div class="cv-location-icon" aria-hidden="true"><span></span></div>
+        <div class="cv-location-copy"><span class="cv-eyeline" data-copy="current">You are here</span><strong id="cv5-current">Entrance</strong><small id="cv5-current-detail"></small></div>
+        <div class="cv-position-data"><span class="cv-position-detail" id="cv5-precision"></span><small class="cv-last-good"><span data-copy="lastPosition">Last good</span> <time id="cv5-last-good">—</time></small></div>
+      </div>
+      <div class="cv-next-panel" id="cv5-next-panel">
+        <div class="cv-next-info">
+          <div class="cv-next-image" id="cv5-next-image" hidden></div>
+          <div class="cv-next-copy"><span class="cv-eyeline" data-copy="next">Next pickup</span><strong id="cv5-next">Choose items to begin</strong><small id="cv5-next-detail"></small></div>
+          <div class="cv-distance"><strong id="cv5-distance">—</strong><span data-copy="distance">Away</span></div>
+        </div>
+        <p class="cv-tip" id="cv5-route-message"></p>
+        <div class="cv-next-actions" id="cv5-actions" hidden><button class="cv-button cv-primary" type="button" data-action="collect-next" id="cv5-collect" data-copy="collectQuantity">Picked up</button><button class="cv-button cv-secondary" id="cv5-skip-next" type="button" data-action="skip-next" data-copy="skip">Skip</button></div>
+      </div>
+      <figure class="cv-map-figure">
+        <div class="cv-map-toolbar"><h3 data-copy="floorMap">Store map</h3><div class="cv-map-switch" role="group" aria-label="Map view"><button type="button" data-action="map-mode" data-mode="3d" aria-pressed="true" data-copy="map3d">3D</button><button type="button" data-action="map-mode" data-mode="2d" aria-pressed="false" data-copy="map2d">2D</button></div></div>
+        <canvas class="cv-map" id="cv5-map" width="972" height="653" role="img" aria-label="Sample store map" tabindex="0"></canvas>
+        <figcaption class="cv-map-key">
+          <span><i class="cv-key cart"></i><span data-copy="yourPosition">You</span></span><span><i class="cv-key line"></i><span data-copy="route">Walk here</span></span><span><i class="cv-key halo"></i><span data-copy="destination">Next shelf</span></span><span><i class="cv-key dashed"></i><span data-copy="planned">Later stops</span></span><span><i class="cv-key point"></i><span data-copy="onMap">Shelf locations</span></span>
+        </figcaption>
+      </figure>
+      <div class="cv-inspection" id="cv5-inspection" hidden></div>
+      <div class="cv-route-summary"><div><span class="cv-eyeline" data-copy="upcoming">Your stops</span><div class="cv-stops" id="cv5-stops"></div></div><div class="cv-total-distance"><span class="cv-eyeline" data-copy="remainingRoute">Remaining route</span><strong id="cv5-total-distance">—</strong></div></div>
+      <button class="cv-button cv-secondary cv-mobile-only cv-edit-list" type="button" data-action="panel" data-panel="shop" data-copy="addMore">Add more groceries</button>
+    </section>
+    <section class="cv-card cv-shopping-list" id="cv5-shopping-list" aria-labelledby="cv5-list-title">
+      <div class="cv-heading"><div><span class="cv-section-kicker" data-copy="section03">03 / YOUR BASKET</span><h2 id="cv5-list-title" tabindex="-1" data-copy="cart">My shopping list</h2><span class="cv-muted" id="cv5-list-count">0 / 15</span></div></div>
+      <p id="cv5-notice" class="cv-notice" role="status" hidden></p><div class="cv-list" id="cv5-list"></div>
+      <div class="cv-list-footer">
+        <div class="cv-total-row"><span data-copy="estimated">Estimated total</span><strong id="cv5-total"></strong></div>
+        <div class="cv-progress" id="cv5-progress"></div>
+        <div class="cv-progress-track" role="progressbar" aria-label="Products collected" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="cv5-progress-track"><span id="cv5-progress-bar"></span></div>
+        <div class="cv-trip-actions"><button class="cv-button cv-primary" type="button" data-action="start" id="cv5-start" data-copy="start">Start shopping</button><button class="cv-button cv-primary cv-mobile-only" type="button" data-action="panel" data-panel="map" id="cv5-back-map" data-copy="backMap" hidden>Back to map</button><button class="cv-button cv-secondary" type="button" data-action="end" id="cv5-end" data-copy="end">End trip</button></div>
+        <div class="cv-local-share" id="cv5-local-share" hidden>
+          <button class="cv-button cv-quiet" type="button" data-action="open-driver" data-copy="openDriver">Open in driver view</button>
+          <button class="cv-button cv-quiet" type="button" data-action="export-order" data-copy="exportOrder">Download order JSON</button>
+        </div>
+      </div>
+    </section>
+    <section class="cv-card cv-driver" id="cv5-driver" aria-labelledby="cv5-driver-title" hidden>
+      <div class="cv-workspace-intro"><span class="cv-workspace-icon" aria-hidden="true">↳</span><div><h1 id="cv5-driver-title" tabindex="-1" data-copy="driverHeading">Pick a delivery order</h1><p data-copy="driverIntro">Load a customer list and follow the in-store pickup route.</p></div></div>
+      <div class="cv-order-import">
+        <h2 data-copy="orderSource">Order source</h2>
+        <div class="cv-order-sources">
+          <button class="cv-button cv-secondary" type="button" data-action="demo-order" data-provider="talabat" data-copy="talabatDemo">Talabat sample</button>
+          <button class="cv-button cv-secondary" type="button" data-action="demo-order" data-provider="keeta" data-copy="keetaDemo">Keeta sample</button>
+        </div>
+        <label class="cv-file-input"><span data-copy="importOrder">Import a Clevart order JSON</span><input type="file" id="cv5-order-file" accept="application/json,.json"></label>
+        <p class="cv-muted" data-copy="orderSourceHint">Platform samples run locally. Imported files use the Clevart order format.</p>
+      </div>
+      <p class="cv-notice" id="cv5-driver-notice" role="status" hidden></p>
+      <div class="cv-driver-empty" id="cv5-driver-empty" data-copy="orderEmpty">Choose a sample order, import a file, or open a customer list in this view.</div>
+      <div class="cv-driver-detail" id="cv5-driver-detail" hidden>
+        <div class="cv-order-header"><div><span id="cv5-order-provider" class="cv-order-provider"></span><h2 id="cv5-order-id" dir="auto"></h2></div><span id="cv5-order-state" class="cv-order-state" role="status"></span></div>
+        <p id="cv5-order-progress" class="cv-order-progress"></p>
+        <progress id="cv5-order-bar" value="0" max="1" aria-label="Order units picked"></progress>
+        <p id="cv5-order-preferences" class="cv-food-note" hidden></p>
+        <div class="cv-order-actions"><button class="cv-button cv-primary" type="button" data-action="start-picking" id="cv5-start-picking" data-copy="startPicking">Start picking</button><button class="cv-button cv-secondary" type="button" data-action="clear-order" data-copy="clearOrder">Clear order</button><button class="cv-button cv-quiet cv-mobile-only" type="button" data-action="show-guide" data-copy="viewRoute">View pickup route</button></div>
+        <div class="cv-driver-lines" id="cv5-driver-lines"></div>
+      </div>
+    </section>
+    <section class="cv-card cv-simulator" id="cv5-simulator" aria-labelledby="cv5-sim-title" hidden>
+      <div class="cv-workspace-intro"><span class="cv-workspace-icon" aria-hidden="true">▷</span><div><h1 id="cv5-sim-title" tabindex="-1" data-copy="simHeading">Store simulator</h1><p data-copy="simIntro">Run a practice trip and control what position updates the map receives.</p></div></div>
+      <label class="cv-select-label"><span data-copy="scenario">Scenario</span><select id="cv5-sim-scenario"><option value="pickup" data-copy="simPickup">Delivery pickup walkthrough</option><option value="scripted" data-copy="simScripted">Scripted zones and signal loss</option></select></label>
+      <p id="cv5-sim-help" class="cv-muted"></p>
+      <div class="cv-order-actions"><button class="cv-button cv-primary" type="button" data-action="sim-start" id="cv5-sim-start" data-copy="startScenario">Start scenario</button><button class="cv-button cv-quiet cv-mobile-only" type="button" data-action="show-guide" data-copy="viewRoute">View pickup route</button></div>
+      <div class="cv-sim-controls" id="cv5-sim-controls" hidden>
+        <div class="cv-order-header"><h2 data-copy="simControls">Position controls</h2><span id="cv5-sim-feed" class="cv-order-state" role="status"></span></div>
+        <div class="cv-sim-zone" id="cv5-sim-zones" hidden><label class="cv-select-label"><span data-copy="simZone">Simulated zone</span><select id="cv5-sim-zone"></select></label><button class="cv-button cv-secondary" type="button" data-action="sim-zone" data-copy="applyZone">Apply zone</button></div>
+        <div class="cv-order-actions"><button class="cv-button cv-secondary" type="button" data-action="sim-stop" id="cv5-sim-stop" data-copy="stopFeed">Stop updates</button><button class="cv-button cv-secondary" type="button" data-action="sim-invalid" id="cv5-sim-invalid" data-copy="invalidFeed">Send invalid position</button><button class="cv-button cv-secondary" type="button" data-action="sim-resume" id="cv5-sim-resume" data-copy="resumeFeed">Reconnect</button></div>
+        <p class="cv-muted" id="cv5-sim-readout"></p>
+      </div>
+    </section>
+    <section class="cv-card cv-lab" id="cv5-lab" aria-labelledby="cv5-lab-title" hidden dir="ltr" lang="en">
+      <div class="cv-lab-heading"><div><span class="cv-section-kicker">ENGINEERING / MODEL 06</span><h2 id="cv5-lab-title" tabindex="-1">Prototype lab</h2><p class="cv-muted">Option C · separate software and physical BLE evidence</p></div><span class="lab-tag">B7 / B11</span></div>
+      <nav class="lab-tabs" aria-label="Engineering sections">
+        <button type="button" data-lab-action="tab" data-tab="tests" aria-pressed="true">Software tests</button>
+        <button type="button" data-lab-action="tab" data-tab="ble" aria-pressed="false">BLE trial</button>
+        <button type="button" data-lab-action="tab" data-tab="setup" aria-pressed="false">Map &amp; setup</button>
+      </nav>
+      <div class="lab-message" id="cv5-lab-message" role="status" hidden></div>
+      <div data-lab-panel="tests">
+        <div class="lab-panel lab-source">
+          <div class="lab-panel-head"><div><h3>Position source</h3><p id="cv5-lab-source-detail" class="cv-muted">Automatic illustration (not real positioning)</p></div><span class="lab-tag" id="cv5-lab-feed-state">ACTIVE</span></div>
+          <div class="lab-controls"><button type="button" class="cv-button cv-secondary" data-lab-action="auto">Auto walkthrough</button><button type="button" class="cv-button cv-secondary" data-lab-action="scripted">Scripted · 1 Hz</button></div>
+          <div class="lab-controls"><label class="lab-inline-label">Scripted zone<select id="cv5-lab-zone"><option value="ENTRY">Entrance</option><option>A</option><option>B</option><option>C</option><option>D</option></select></label><button type="button" class="cv-button cv-secondary" data-lab-action="set-zone">Set next zone</button></div>
+          <div class="lab-controls"><button type="button" class="cv-button cv-secondary" data-lab-action="stop">Stop updates</button><button type="button" class="cv-button cv-warning" data-lab-action="invalid">Invalid position</button><button type="button" class="cv-button cv-secondary" data-lab-action="recover">Reconnect</button></div>
+          <p class="lab-note">Scripted zones are approximate. Two fresh off-route observations confirm departure; stopped updates expire after 5 s. Switch back to Shop to edit the list.</p>
+          <div class="lab-mini-stats"><div><span>Latest route time</span><strong id="cv5-lab-last-route">—</strong></div><div><span>Latest pause time</span><strong id="cv5-lab-last-loss">—</strong></div><div><span>Last route reason</span><strong id="cv5-lab-reason">—</strong></div></div>
+          <dl class="lab-dl lab-route-history"><dt>Previous route</dt><dd id="cv5-lab-prev-route">—</dd><dt>Displayed route</dt><dd id="cv5-lab-new-route">—</dd><dt>Start zone</dt><dd id="cv5-lab-route-zone">—</dd></dl>
+        </div>
+        <div class="lab-panel">
+          <div class="lab-panel-head"><div><h3>Acceptance test runner</h3><p class="cv-muted">Real timings of scripted tests in this browser. Keep the route witness visible.</p></div><span class="lab-tag">AC1 / AC3 / AC4</span></div>
+          <div class="lab-form-grid">
+            <label class="lab-wide">Test environment<select id="cv5-lab-target"><option value="development browser">Development browser</option><option value="Device D (operator identified)">Device D · operator identified</option></select></label>
+            <label>Device model<input id="cv5-lab-device" placeholder="Enter actual model" maxlength="100"></label><label>OS / version<input id="cv5-lab-os" placeholder="Enter actual version" maxlength="100"></label>
+          </div>
+          <p class="lab-note">Selecting Device D is a declaration by the operator, not automatic device verification. Illustrative maps are not lab results.</p>
+          <div class="lab-controls"><button type="button" class="cv-button cv-primary" data-lab-action="run-all">Run all tests</button><button type="button" class="cv-button cv-secondary" data-lab-action="run-routes">Speed + quality</button><button type="button" class="cv-button cv-secondary" data-lab-action="run-loss">Loss only</button><button type="button" class="cv-button cv-warning" data-lab-action="cancel" id="cv5-lab-cancel" disabled>Cancel run</button></div>
+          <p class="lab-note">The runner replaces the current demo list. The 10 stopped-update trials take at least 50 seconds.</p>
+          <div class="lab-progress"><div><span id="cv5-lab-progress-label">No run in progress</span><strong id="cv5-lab-progress-count">0 / 80</strong></div><progress id="cv5-lab-progress" value="0" max="80" aria-label="Acceptance trial progress"></progress></div>
+          <div class="lab-metrics" id="cv5-lab-metrics"></div>
+          <label class="lab-inline-label lab-run-label">Recorded run<select id="cv5-lab-run-select"><option value="">No saved runs</option></select></label>
+          <div id="cv5-lab-run-info" class="lab-note"></div>
+          <details class="lab-details"><summary>Case results (including failures)</summary><div id="cv5-lab-results" class="lab-table-scroll"><p class="cv-muted">No trials recorded.</p></div></details>
+          <div class="lab-controls"><button type="button" class="cv-button cv-secondary" data-lab-action="software-json">Export software JSON</button><button type="button" class="cv-button cv-secondary" data-lab-action="software-csv">Export software CSV</button></div>
+        </div>
+        <div class="lab-panel"><div class="lab-panel-head"><div><h3>Trial event log</h3><p class="cv-muted" id="cv5-lab-log-count">0 events</p></div><span class="lab-tag" id="cv5-lab-storage">Memory</span></div><div id="cv5-lab-events" class="lab-event-list"></div><p class="lab-note">This log records prototype events only, not shopper identity. Export before clearing browser storage.</p></div>
+      </div>
+      <div data-lab-panel="ble" hidden>
+        <div class="lab-callout"><strong>Physical BLE experiment · AC2 / NFR-03</strong><p>In the Model 6 Android app, open BLE scanner, configure the four beacon IDs and start a trial scan. Return here to use the latest estimate. In the browser, enter a measured estimate from a real scanner.</p></div>
+        <div class="lab-panel">
+          <div class="lab-panel-head"><div><h3>Physical setup record</h3><p class="cv-muted">4 zone beacons + 1 spare · Device D</p></div><span class="lab-tag" id="cv5-ble-session-status">NOT STARTED</span></div>
+          <form id="cv5-ble-config" class="lab-form-grid">
+            <label>Samsung model<input name="device" placeholder="Actual make/model" required maxlength="120"></label><label>Android version<input name="os" placeholder="Actual OS version" required maxlength="120"></label>
+            <label>Scanner / permissions<input name="scanner" placeholder="App &amp; scan settings" required maxlength="180"></label><label>Broadcast format<input name="format" placeholder="Verified format" required maxlength="100"></label>
+            <label>Advertising interval<input name="interval" placeholder="Actual setting + unit" required maxlength="100"></label><label>TX power<input name="power" placeholder="Actual setting + unit" required maxlength="100"></label>
+            <label>Beacon A ID<input name="idA" required maxlength="128" placeholder="Actual ID"></label><label>Beacon B ID<input name="idB" required maxlength="128" placeholder="Actual ID"></label>
+            <label>Beacon C ID<input name="idC" required maxlength="128" placeholder="Actual ID"></label><label>Beacon D ID<input name="idD" required maxlength="128" placeholder="Actual ID"></label>
+            <label class="lab-wide">Zone rule / calibration<textarea name="zoneRule" rows="2" required maxlength="1000" placeholder="Actual filtering, zone decision and calibration"></textarea></label>
+            <label class="lab-wide">Beacon placements<textarea name="placement" rows="2" required maxlength="1000" placeholder="Heights, orientation, distances and placement"></textarea></label>
+            <label class="lab-wide">Occupied condition<textarea name="occupiedNotes" rows="2" required maxlength="1000" placeholder="Participant positions and occupied setup; no names"></textarea></label>
+            <button type="submit" class="cv-button cv-primary lab-wide">Start new physical session</button>
+          </form>
+          <label class="lab-inline-label lab-run-label">Recorded session<select id="cv5-ble-session-select"><option value="">No physical sessions</option></select></label>
+          <p class="lab-note" id="cv5-ble-session-summary">Record confirmed settings before testing. No measurements have been entered.</p>
+        </div>
+        <div class="lab-panel">
+          <div class="lab-panel-head"><div><h3>Record an observation</h3><p class="cv-muted">5 eligible observations per zone per condition; speed 0.8–1.2 m/s</p></div></div>
+          <div class="lab-bridge"><div><strong>Scanner bridge</strong><p id="cv5-ble-bridge">Waiting for a real scanner estimate. No receiver connected.</p></div><button type="button" class="cv-button cv-secondary" id="cv5-ble-use" data-lab-action="use-scanner" disabled>Use latest</button></div>
+          <form id="cv5-ble-form" class="lab-form-grid">
+            <label>Condition<select name="condition"><option value="clear">Clear aisles</option><option value="occupied">Occupied aisles</option></select></label>
+            <label>Ground truth<select name="groundTruth"><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+            <label>Predicted zone<select name="predictedZone" required><option value="">Choose observed result</option><option>A</option><option>B</option><option>C</option><option>D</option><option value="UNKNOWN">Unavailable / unknown</option></select></label>
+            <label>Segment distance (m)<input name="distanceM" type="number" step="any" min="0.001" required placeholder="Measured"></label><label>Elapsed time (s)<input name="elapsedS" type="number" step="any" min="0.001" required placeholder="Measured"></label>
+            <label class="lab-wide">Notes / raw RSSI if available<textarea name="notes" rows="2" maxlength="2000" placeholder="Observation quality; omit names"></textarea></label>
+            <button type="submit" class="cv-button cv-primary lab-wide">Save measured observation</button>
+          </form>
+          <div class="lab-metrics" id="cv5-ble-metrics"></div>
+          <details class="lab-details"><summary>Recorded observations / exclusions</summary><div class="lab-table-scroll" id="cv5-ble-rows"></div></details>
+          <div class="lab-controls"><button type="button" class="cv-button cv-secondary" data-lab-action="ble-json">Export physical BLE JSON</button><button type="button" class="cv-button cv-secondary" data-lab-action="ble-csv">Export physical BLE CSV</button></div>
+        </div>
+      </div>
+      <div data-lab-panel="setup" hidden>
+        <div class="lab-callout"><strong>Room 27 is not measured yet.</strong><p>The supplied map is illustrative. Replace it with the team's measured graph and 20-product catalogue. The same dataset drives the map, routing, trial cases and BLE zone IDs.</p></div>
+        <div class="lab-panel"><h3>Active dataset</h3><dl class="lab-dl" id="cv5-lab-dataset-info"></dl><div class="lab-controls"><button type="button" class="cv-button cv-secondary" data-lab-action="data-export">Export current dataset</button><button type="button" class="cv-button cv-secondary" data-lab-action="data-template">Download template</button></div><label class="lab-file-label">Import validated JSON<input id="cv5-lab-import" type="file" accept="application/json,.json"></label><button type="button" class="cv-button cv-warning" data-lab-action="data-reset">Restore illustrative dataset</button><p class="lab-note">Import resets all three workspaces and keeps trial evidence. Use measured edge distances, ENTRY and A–D, distinct node IDs and 20 products. Keep the map version fixed during trials.</p></div>
+        <div class="lab-panel"><h3>Hardware handoff</h3><p class="cv-muted">The Android scanner sends an aisle zone, capture time and validity to the BLE trial panel. Configure the beacons and verify permissions on the recorded device.</p><pre class="lab-code" id="cv5-bridge-sample"></pre><p class="lab-note">Example message only. See POSITION_INTERFACE.md for the contract.</p></div>
+        <div class="lab-panel"><h3>Evidence &amp; device readiness</h3><ul class="lab-checklist"><li>Route, catalogue and logs stay local; no runtime server.</li><li>Verify touch layout and timing on the actual Device D.</li><li>Record actual beacon format/configuration and measured layout.</li><li>Run the separate 40-observation BLE study; retain failures.</li><li>Export results and archive the matching map/version before the committee demo.</li></ul></div>
+      </div>
+    </section>
+  </main>
+  <p class="cv-floating-notice" id="cv5-floating-notice" role="status" hidden></p>
+  <footer class="cv-footer">
+    <div><span class="cv-footer-mark">Clevart.</span><span data-copy="footerText">Model 6 · Option C · Offline prototype</span></div>
+    <button class="cv-button cv-download" type="button" data-action="download" data-copy="download">Save offline app</button>
+  </footer>
+  </div>
+  <div class="cv-dialog-backdrop" id="cv5-dialog" hidden>
+    <section class="cv-dialog" role="dialog" aria-modal="true" aria-labelledby="cv5-dialog-title"><h2 id="cv5-dialog-title" data-copy="confirmEnd">End this shopping trip?</h2><p data-copy="confirmEndDesc">The cart screen will clear its shopping list.</p><div class="cv-trip-actions"><button type="button" class="cv-button cv-secondary" data-action="cancel-end" data-copy="cancel">Cancel</button><button type="button" class="cv-button cv-primary" data-action="confirm-end" data-copy="end">End trip</button></div></section>
+  </div>
+</div>

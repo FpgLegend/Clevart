@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "provider": "other",
+  "orderId": "CV-DEMO-301",
+  "mapId": "illustrative-lab-v5",
+  "demo": true,
+  "items": [
+    {"sku": "bananas", "quantity": 2},
+    {"sku": "rice", "quantity": 1},
+    {"sku": "olive-oil", "quantity": 1}
+  ],
+  "preferences": {"diet": "vegan", "avoid": ["milk", "wheat"]}
+}

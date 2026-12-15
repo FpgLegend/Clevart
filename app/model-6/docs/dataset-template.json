@@ -1,0 +1,1244 @@
+{
+  "schemaVersion": 1,
+  "id": "illustrative-lab-v5",
+  "label": "Illustrative four-zone lab",
+  "provenance": "illustrative",
+  "map": {
+    "id": "illustrative-lab-v5",
+    "width": 734,
+    "height": 524,
+    "unitsPerMetre": 45,
+    "sections": [
+      {
+        "id": "A",
+        "x": 145,
+        "name": {
+          "en": "Produce",
+          "ar": "الخضار والفواكه"
+        }
+      },
+      {
+        "id": "B",
+        "x": 303,
+        "name": {
+          "en": "Pantry",
+          "ar": "المؤن"
+        }
+      },
+      {
+        "id": "C",
+        "x": 461,
+        "name": {
+          "en": "Dairy",
+          "ar": "الألبان"
+        }
+      },
+      {
+        "id": "D",
+        "x": 619,
+        "name": {
+          "en": "Household",
+          "ar": "مستلزمات المنزل"
+        }
+      }
+    ],
+    "zones": {
+      "A": {
+        "en": "Aisle A",
+        "ar": "الممر أ"
+      },
+      "B": {
+        "en": "Aisle B",
+        "ar": "الممر ب"
+      },
+      "C": {
+        "en": "Aisle C",
+        "ar": "الممر ج"
+      },
+      "D": {
+        "en": "Aisle D",
+        "ar": "الممر د"
+      },
+      "ENTRY": {
+        "en": "Entrance",
+        "ar": "المدخل"
+      },
+      "FRONT": {
+        "en": "Front walkway",
+        "ar": "الممر الأمامي"
+      },
+      "REAR": {
+        "en": "Rear walkway",
+        "ar": "الممر الخلفي"
+      }
+    },
+    "nodes": [
+      {
+        "id": "ENTRY",
+        "zoneId": "ENTRY",
+        "x": 40,
+        "y": 464
+      },
+      {
+        "id": "A-front",
+        "zoneId": "FRONT",
+        "x": 145,
+        "y": 464
+      },
+      {
+        "id": "A1",
+        "zoneId": "A",
+        "x": 145,
+        "y": 406
+      },
+      {
+        "id": "A2",
+        "zoneId": "A",
+        "x": 145,
+        "y": 345
+      },
+      {
+        "id": "A3",
+        "zoneId": "A",
+        "x": 145,
+        "y": 284
+      },
+      {
+        "id": "A4",
+        "zoneId": "A",
+        "x": 145,
+        "y": 223
+      },
+      {
+        "id": "A5",
+        "zoneId": "A",
+        "x": 145,
+        "y": 162
+      },
+      {
+        "id": "A-rear",
+        "zoneId": "REAR",
+        "x": 145,
+        "y": 100
+      },
+      {
+        "id": "B-front",
+        "zoneId": "FRONT",
+        "x": 303,
+        "y": 464
+      },
+      {
+        "id": "B1",
+        "zoneId": "B",
+        "x": 303,
+        "y": 406
+      },
+      {
+        "id": "B2",
+        "zoneId": "B",
+        "x": 303,
+        "y": 345
+      },
+      {
+        "id": "B3",
+        "zoneId": "B",
+        "x": 303,
+        "y": 284
+      },
+      {
+        "id": "B4",
+        "zoneId": "B",
+        "x": 303,
+        "y": 223
+      },
+      {
+        "id": "B5",
+        "zoneId": "B",
+        "x": 303,
+        "y": 162
+      },
+      {
+        "id": "B-rear",
+        "zoneId": "REAR",
+        "x": 303,
+        "y": 100
+      },
+      {
+        "id": "C-front",
+        "zoneId": "FRONT",
+        "x": 461,
+        "y": 464
+      },
+      {
+        "id": "C1",
+        "zoneId": "C",
+        "x": 461,
+        "y": 406
+      },
+      {
+        "id": "C2",
+        "zoneId": "C",
+        "x": 461,
+        "y": 345
+      },
+      {
+        "id": "C3",
+        "zoneId": "C",
+        "x": 461,
+        "y": 284
+      },
+      {
+        "id": "C4",
+        "zoneId": "C",
+        "x": 461,
+        "y": 223
+      },
+      {
+        "id": "C5",
+        "zoneId": "C",
+        "x": 461,
+        "y": 162
+      },
+      {
+        "id": "C-rear",
+        "zoneId": "REAR",
+        "x": 461,
+        "y": 100
+      },
+      {
+        "id": "D-front",
+        "zoneId": "FRONT",
+        "x": 619,
+        "y": 464
+      },
+      {
+        "id": "D1",
+        "zoneId": "D",
+        "x": 619,
+        "y": 406
+      },
+      {
+        "id": "D2",
+        "zoneId": "D",
+        "x": 619,
+        "y": 345
+      },
+      {
+        "id": "D3",
+        "zoneId": "D",
+        "x": 619,
+        "y": 284
+      },
+      {
+        "id": "D4",
+        "zoneId": "D",
+        "x": 619,
+        "y": 223
+      },
+      {
+        "id": "D5",
+        "zoneId": "D",
+        "x": 619,
+        "y": 162
+      },
+      {
+        "id": "D-rear",
+        "zoneId": "REAR",
+        "x": 619,
+        "y": 100
+      }
+    ],
+    "edges": [
+      {
+        "from": "A-front",
+        "to": "A1",
+        "metres": 1.288888888888889
+      },
+      {
+        "from": "A1",
+        "to": "A2",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "A2",
+        "to": "A3",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "A3",
+        "to": "A4",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "A4",
+        "to": "A5",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "A5",
+        "to": "A-rear",
+        "metres": 1.3777777777777778
+      },
+      {
+        "from": "B-front",
+        "to": "B1",
+        "metres": 1.288888888888889
+      },
+      {
+        "from": "B1",
+        "to": "B2",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "B2",
+        "to": "B3",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "B3",
+        "to": "B4",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "B4",
+        "to": "B5",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "B5",
+        "to": "B-rear",
+        "metres": 1.3777777777777778
+      },
+      {
+        "from": "C-front",
+        "to": "C1",
+        "metres": 1.288888888888889
+      },
+      {
+        "from": "C1",
+        "to": "C2",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "C2",
+        "to": "C3",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "C3",
+        "to": "C4",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "C4",
+        "to": "C5",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "C5",
+        "to": "C-rear",
+        "metres": 1.3777777777777778
+      },
+      {
+        "from": "D-front",
+        "to": "D1",
+        "metres": 1.288888888888889
+      },
+      {
+        "from": "D1",
+        "to": "D2",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "D2",
+        "to": "D3",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "D3",
+        "to": "D4",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "D4",
+        "to": "D5",
+        "metres": 1.3555555555555556
+      },
+      {
+        "from": "D5",
+        "to": "D-rear",
+        "metres": 1.3777777777777778
+      },
+      {
+        "from": "ENTRY",
+        "to": "A-front",
+        "metres": 2.3333333333333335
+      },
+      {
+        "from": "A-front",
+        "to": "B-front",
+        "metres": 3.511111111111111
+      },
+      {
+        "from": "A-rear",
+        "to": "B-rear",
+        "metres": 3.511111111111111
+      },
+      {
+        "from": "B-front",
+        "to": "C-front",
+        "metres": 3.511111111111111
+      },
+      {
+        "from": "B-rear",
+        "to": "C-rear",
+        "metres": 3.511111111111111
+      },
+      {
+        "from": "C-front",
+        "to": "D-front",
+        "metres": 3.511111111111111
+      },
+      {
+        "from": "C-rear",
+        "to": "D-rear",
+        "metres": 3.511111111111111
+      }
+    ],
+    "representatives": {
+      "ENTRY": "ENTRY",
+      "A": "A3",
+      "B": "B3",
+      "C": "C3",
+      "D": "D3",
+      "FRONT": "B-front",
+      "REAR": "B-rear"
+    },
+    "fixtures": [
+      {
+        "x": 97,
+        "y": 130,
+        "w": 24,
+        "d": 304,
+        "h": 21,
+        "zoneId": "A"
+      },
+      {
+        "x": 255,
+        "y": 130,
+        "w": 24,
+        "d": 304,
+        "h": 21,
+        "zoneId": "B"
+      },
+      {
+        "x": 413,
+        "y": 130,
+        "w": 24,
+        "d": 304,
+        "h": 21,
+        "zoneId": "C"
+      },
+      {
+        "x": 571,
+        "y": 130,
+        "w": 24,
+        "d": 304,
+        "h": 21,
+        "zoneId": "D"
+      }
+    ],
+    "shelfDisplays": {
+      "bananas": {
+        "x": 168,
+        "y": 383,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "apples": {
+        "x": 168,
+        "y": 322,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "cucumber": {
+        "x": 168,
+        "y": 261,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "tomatoes": {
+        "x": 168,
+        "y": 200,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "oranges": {
+        "x": 168,
+        "y": 139,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "pasta": {
+        "x": 326,
+        "y": 383,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "rice": {
+        "x": 326,
+        "y": 322,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "oats": {
+        "x": 326,
+        "y": 261,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "lentils": {
+        "x": 326,
+        "y": 200,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "olive-oil": {
+        "x": 326,
+        "y": 139,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "milk": {
+        "x": 484,
+        "y": 383,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "yogurt": {
+        "x": 484,
+        "y": 322,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "cheese": {
+        "x": 484,
+        "y": 261,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "butter": {
+        "x": 484,
+        "y": 200,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "labneh": {
+        "x": 484,
+        "y": 139,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "tissues": {
+        "x": 642,
+        "y": 383,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "dish-soap": {
+        "x": 642,
+        "y": 322,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "laundry-detergent": {
+        "x": 642,
+        "y": 261,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "sponges": {
+        "x": 642,
+        "y": 200,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      },
+      "paper-towels": {
+        "x": 642,
+        "y": 139,
+        "w": 49,
+        "d": 46,
+        "h": 30
+      }
+    },
+    "zoneLabels": {
+      "A": {
+        "x": 149,
+        "y": 48
+      },
+      "B": {
+        "x": 307,
+        "y": 48
+      },
+      "C": {
+        "x": 465,
+        "y": 48
+      },
+      "D": {
+        "x": 623,
+        "y": 48
+      }
+    },
+    "entranceLabel": {
+      "x": 52,
+      "y": 502
+    },
+    "beacons": []
+  },
+  "products": [
+    {
+      "id": "bananas",
+      "name": {
+        "en": "Bananas",
+        "ar": "موز"
+      },
+      "description": {
+        "en": "Fresh yellow bananas",
+        "ar": "موز أصفر طازج"
+      },
+      "unit": {
+        "en": "1 kg",
+        "ar": "١ كغ"
+      },
+      "priceFils": 650,
+      "zoneId": "A",
+      "nodeId": "A1",
+      "shelf": "A1",
+      "categoryId": "fruit",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "apples",
+      "name": {
+        "en": "Red apples",
+        "ar": "تفاح أحمر"
+      },
+      "description": {
+        "en": "Crisp, sweet red apples",
+        "ar": "تفاح أحمر حلو ومقرمش"
+      },
+      "unit": {
+        "en": "1 kg",
+        "ar": "١ كغ"
+      },
+      "priceFils": 1150,
+      "zoneId": "A",
+      "nodeId": "A2",
+      "shelf": "A2",
+      "categoryId": "fruit",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "cucumber",
+      "name": {
+        "en": "Cucumbers",
+        "ar": "خيار"
+      },
+      "description": {
+        "en": "Fresh local cucumbers",
+        "ar": "خيار محلي طازج"
+      },
+      "unit": {
+        "en": "500 g",
+        "ar": "٥٠٠ غ"
+      },
+      "priceFils": 450,
+      "zoneId": "A",
+      "nodeId": "A3",
+      "shelf": "A3",
+      "categoryId": "vegetables",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "tomatoes",
+      "name": {
+        "en": "Tomatoes",
+        "ar": "طماطم"
+      },
+      "description": {
+        "en": "Ripe salad tomatoes",
+        "ar": "طماطم ناضجة للسلطة"
+      },
+      "unit": {
+        "en": "500 g",
+        "ar": "٥٠٠ غ"
+      },
+      "priceFils": 550,
+      "zoneId": "A",
+      "nodeId": "A4",
+      "shelf": "A4",
+      "categoryId": "vegetables",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "oranges",
+      "name": {
+        "en": "Oranges",
+        "ar": "برتقال"
+      },
+      "description": {
+        "en": "Juicy sweet oranges",
+        "ar": "برتقال حلو وعصيري"
+      },
+      "unit": {
+        "en": "1 kg",
+        "ar": "١ كغ"
+      },
+      "priceFils": 850,
+      "zoneId": "A",
+      "nodeId": "A5",
+      "shelf": "A5",
+      "categoryId": "fruit",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "pasta",
+      "name": {
+        "en": "Pasta",
+        "ar": "معكرونة"
+      },
+      "description": {
+        "en": "Classic durum wheat pasta",
+        "ar": "معكرونة القمح الصلب"
+      },
+      "unit": {
+        "en": "500 g",
+        "ar": "٥٠٠ غ"
+      },
+      "priceFils": 490,
+      "zoneId": "B",
+      "nodeId": "B1",
+      "shelf": "B1",
+      "categoryId": "pasta-grains",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "contains",
+          "egg": "may-contain",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "rice",
+      "name": {
+        "en": "Basmati rice",
+        "ar": "أرز بسمتي"
+      },
+      "description": {
+        "en": "Fragrant long-grain rice",
+        "ar": "أرز طويل الحبة وعطري"
+      },
+      "unit": {
+        "en": "1 kg",
+        "ar": "١ كغ"
+      },
+      "priceFils": 1250,
+      "zoneId": "B",
+      "nodeId": "B2",
+      "shelf": "B2",
+      "categoryId": "pasta-grains",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "oats",
+      "name": {
+        "en": "Rolled oats",
+        "ar": "شوفان"
+      },
+      "description": {
+        "en": "Whole-grain breakfast oats",
+        "ar": "شوفان كامل للإفطار"
+      },
+      "unit": {
+        "en": "500 g",
+        "ar": "٥٠٠ غ"
+      },
+      "priceFils": 890,
+      "zoneId": "B",
+      "nodeId": "B3",
+      "shelf": "B3",
+      "categoryId": "breakfast",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "may-contain",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "lentils",
+      "name": {
+        "en": "Red lentils",
+        "ar": "عدس أحمر"
+      },
+      "description": {
+        "en": "Dried split red lentils",
+        "ar": "عدس أحمر مجروش"
+      },
+      "unit": {
+        "en": "500 g",
+        "ar": "٥٠٠ غ"
+      },
+      "priceFils": 690,
+      "zoneId": "B",
+      "nodeId": "B4",
+      "shelf": "B4",
+      "categoryId": "legumes",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "olive-oil",
+      "name": {
+        "en": "Olive oil",
+        "ar": "زيت زيتون"
+      },
+      "description": {
+        "en": "Extra virgin olive oil",
+        "ar": "زيت زيتون بكر ممتاز"
+      },
+      "unit": {
+        "en": "500 ml",
+        "ar": "٥٠٠ مل"
+      },
+      "priceFils": 2200,
+      "zoneId": "B",
+      "nodeId": "B5",
+      "shelf": "B5",
+      "categoryId": "cooking-oils",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegan",
+        "allergens": {
+          "milk": "not-listed",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "milk",
+      "name": {
+        "en": "Fresh milk",
+        "ar": "حليب طازج"
+      },
+      "description": {
+        "en": "Full-fat fresh milk",
+        "ar": "حليب طازج كامل الدسم"
+      },
+      "unit": {
+        "en": "1 L",
+        "ar": "١ لتر"
+      },
+      "priceFils": 590,
+      "zoneId": "C",
+      "nodeId": "C1",
+      "shelf": "C1",
+      "categoryId": "milk-yogurt",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegetarian",
+        "allergens": {
+          "milk": "contains",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "yogurt",
+      "name": {
+        "en": "Plain yogurt",
+        "ar": "زبادي"
+      },
+      "description": {
+        "en": "Creamy natural yogurt",
+        "ar": "زبادي طبيعي كريمي"
+      },
+      "unit": {
+        "en": "170 g",
+        "ar": "١٧٠ غ"
+      },
+      "priceFils": 250,
+      "zoneId": "C",
+      "nodeId": "C2",
+      "shelf": "C2",
+      "categoryId": "milk-yogurt",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegetarian",
+        "allergens": {
+          "milk": "contains",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "cheese",
+      "name": {
+        "en": "Cheddar cheese",
+        "ar": "جبن شيدر"
+      },
+      "description": {
+        "en": "Mild cheddar block",
+        "ar": "قطعة جبن شيدر معتدل"
+      },
+      "unit": {
+        "en": "200 g",
+        "ar": "٢٠٠ غ"
+      },
+      "priceFils": 950,
+      "zoneId": "C",
+      "nodeId": "C3",
+      "shelf": "C3",
+      "categoryId": "cheese-butter",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "unspecified",
+        "allergens": {
+          "milk": "contains",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "butter",
+      "name": {
+        "en": "Unsalted butter",
+        "ar": "زبدة غير مملحة"
+      },
+      "description": {
+        "en": "Creamy unsalted butter",
+        "ar": "زبدة كريمية غير مملحة"
+      },
+      "unit": {
+        "en": "200 g",
+        "ar": "٢٠٠ غ"
+      },
+      "priceFils": 1100,
+      "zoneId": "C",
+      "nodeId": "C4",
+      "shelf": "C4",
+      "categoryId": "cheese-butter",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegetarian",
+        "allergens": {
+          "milk": "contains",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "labneh",
+      "name": {
+        "en": "Labneh",
+        "ar": "لبنة"
+      },
+      "description": {
+        "en": "Smooth strained yogurt",
+        "ar": "لبنة ناعمة"
+      },
+      "unit": {
+        "en": "200 g",
+        "ar": "٢٠٠ غ"
+      },
+      "priceFils": 750,
+      "zoneId": "C",
+      "nodeId": "C5",
+      "shelf": "C5",
+      "categoryId": "milk-yogurt",
+      "foodLabel": {
+        "source": "sample",
+        "diet": "vegetarian",
+        "allergens": {
+          "milk": "contains",
+          "wheat": "not-listed",
+          "egg": "not-listed",
+          "soy": "not-listed",
+          "peanuts": "not-listed",
+          "tree-nuts": "not-listed",
+          "sesame": "not-listed",
+          "fish": "not-listed",
+          "shellfish": "not-listed"
+        }
+      }
+    },
+    {
+      "id": "tissues",
+      "name": {
+        "en": "Facial tissues",
+        "ar": "مناديل وجه"
+      },
+      "description": {
+        "en": "Soft two-ply tissues",
+        "ar": "مناديل ناعمة بطبقتين"
+      },
+      "unit": {
+        "en": "100 sheets",
+        "ar": "١٠٠ منديل"
+      },
+      "priceFils": 490,
+      "zoneId": "D",
+      "nodeId": "D1",
+      "shelf": "D1",
+      "categoryId": "paper"
+    },
+    {
+      "id": "dish-soap",
+      "name": {
+        "en": "Dish soap",
+        "ar": "سائل غسيل الصحون"
+      },
+      "description": {
+        "en": "Lemon dishwashing liquid",
+        "ar": "سائل صحون برائحة الليمون"
+      },
+      "unit": {
+        "en": "500 ml",
+        "ar": "٥٠٠ مل"
+      },
+      "priceFils": 650,
+      "zoneId": "D",
+      "nodeId": "D2",
+      "shelf": "D2",
+      "categoryId": "dish-care"
+    },
+    {
+      "id": "laundry-detergent",
+      "name": {
+        "en": "Laundry detergent",
+        "ar": "منظف غسيل"
+      },
+      "description": {
+        "en": "Liquid laundry detergent",
+        "ar": "منظف غسيل سائل"
+      },
+      "unit": {
+        "en": "1 L",
+        "ar": "١ لتر"
+      },
+      "priceFils": 1900,
+      "zoneId": "D",
+      "nodeId": "D3",
+      "shelf": "D3",
+      "categoryId": "laundry"
+    },
+    {
+      "id": "sponges",
+      "name": {
+        "en": "Cleaning sponges",
+        "ar": "إسفنج تنظيف"
+      },
+      "description": {
+        "en": "Multi-purpose scrub sponges",
+        "ar": "إسفنج متعدد الاستخدام"
+      },
+      "unit": {
+        "en": "3 pack",
+        "ar": "٣ قطع"
+      },
+      "priceFils": 550,
+      "zoneId": "D",
+      "nodeId": "D4",
+      "shelf": "D4",
+      "categoryId": "dish-care"
+    },
+    {
+      "id": "paper-towels",
+      "name": {
+        "en": "Paper towels",
+        "ar": "مناشف ورقية"
+      },
+      "description": {
+        "en": "Absorbent kitchen rolls",
+        "ar": "لفائف مطبخ ماصة"
+      },
+      "unit": {
+        "en": "2 rolls",
+        "ar": "لفافتان"
+      },
+      "priceFils": 950,
+      "zoneId": "D",
+      "nodeId": "D5",
+      "shelf": "D5",
+      "categoryId": "paper"
+    }
+  ]
+}

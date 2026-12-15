@@ -1,0 +1,11 @@
+{
+  "browserVersion": "131.0.6778.85",
+  "checks": [
+    "Category, vegan and allergen filters; uncertain wheat label excluded",
+    "Customer order export and local handoff; wrong map and unmatched SKU handling; driver pick, unavailable and resume",
+    "Simulator position control, five-second stale pause, invalid input and reconnection",
+    "BLE bridge does not steer, simulator creates no physical measurements, workflows retain independent state",
+    "Mobile-width RTL driver and simulator with no horizontal overflow"
+  ],
+  "status": "passed"
+}

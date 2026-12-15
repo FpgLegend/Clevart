@@ -1,0 +1,36 @@
+
+> clevart-model-5@5.0.1 test
+> node --test test/*.test.cjs
+
+✔ 20 bilingual products and shelf locations are valid (5.99812ms)
+✔ quantities, integer-fils totals and the list limit (0.543678ms)
+✔ starting guidance requires a remaining item and valid position (1.05742ms)
+✔ automatic travel stops at the exact shelf and continues from the collected location (9.37769ms)
+✔ adding a product on a walkable edge replans from its precise current location (1.475932ms)
+✔ skip and resume preserve quantity and restore destination (0.525871ms)
+✔ zone-only BLE messages retain approximate positioning and collection confirmation (0.428607ms)
+✔ two fresh off-route messages confirm departure, duplicates do not count (1.257137ms)
+✔ five-second cutoff, explicit loss, retained list and recovery (0.411301ms)
+✔ shared-screen timeout and explicit end clear the shopping list (1.565986ms)
+✔ 20 sample routes match an independent exhaustive exact route reference (61.494937ms)
+✔ 2D and 3D map labels pick the same product locations at both desktop and phone widths (4.659051ms)
+✔ canonical component names and configurable versioned dataset (6.71872ms)
+✔ dataset validation rejects malformed weights, IDs, counts and zone mapping (2.936933ms)
+✔ scripted source emits fresh discrete observations at target 1 Hz and stops without fake updates (1.712474ms)
+✔ adapter rejects future, unknown, stale and mismatched positions; ignores duplicate valid samples (0.163293ms)
+✔ fixed acceptance case counts, 1/5/15 distribution, actions and stopped/invalid split (1.975054ms)
+✔ 20 fixed initial/quality cases match independent exact references including 15 destinations (344.417136ms)
+✔ independent route audit detects omitted stops, wrong origin, nonwalkable edge and false unreachable flag (0.769123ms)
+✔ disconnected graph flags unreachable products and blocks guidance when all destinations unreachable (1.220092ms)
+✔ software evidence keeps run IDs, input snapshot, results, failures and independent groups (2.909933ms)
+✔ physical BLE recorder retains out-of-speed and incorrect attempts without merging conditions (unit-test only) (0.905344ms)
+✔ separate physical receiver validates map, zone, validity and timestamps; accepts optional RSSI (0.238604ms)
+✔ CSV retains cells safely; build is self-contained with no accidental HTML closing tags in script (0.881409ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 470.421188

@@ -1,0 +1,37 @@
+✔ 20 bilingual products and shelf locations are valid (7.984773ms)
+✔ quantities, integer-fils totals and the list limit (2.573194ms)
+✔ starting guidance requires a remaining item and valid position (3.358574ms)
+✔ automatic travel stops at the exact shelf and continues from the collected location (22.639436ms)
+✔ adding a product on a walkable edge replans from its precise current location (4.307227ms)
+✔ skip and resume preserve quantity and restore destination (0.836966ms)
+✔ zone-only BLE messages retain approximate positioning and collection confirmation (0.572133ms)
+✔ two fresh off-route messages confirm departure, duplicates do not count (0.45176ms)
+✔ five-second cutoff, explicit loss, retained list and recovery (1.238082ms)
+✔ shared-screen timeout and explicit end clear the shopping list (3.87319ms)
+✔ 20 sample routes match an independent exhaustive exact route reference (152.118111ms)
+✔ 2D and 3D map labels pick the same product locations at both desktop and phone widths (9.985302ms)
+✔ canonical component names and configurable versioned dataset (20.482746ms)
+✔ dataset validation rejects malformed weights, IDs, counts and zone mapping (6.194606ms)
+✔ scripted source emits fresh discrete observations at target 1 Hz and stops without fake updates (4.14731ms)
+✔ adapter rejects future, unknown, stale and mismatched positions; ignores duplicate valid samples (0.497365ms)
+✔ fixed acceptance case counts, 1/5/15 distribution, actions and stopped/invalid split (3.00153ms)
+✔ 20 fixed initial/quality cases match independent exact references including 15 destinations (747.014592ms)
+✔ independent route audit detects omitted stops, wrong origin, nonwalkable edge and false unreachable flag (1.46296ms)
+✔ disconnected graph flags unreachable products and blocks guidance when all destinations unreachable (2.059919ms)
+✔ software evidence keeps run IDs, input snapshot, results, failures and independent groups (4.944622ms)
+✔ physical BLE recorder retains out-of-speed and incorrect attempts without merging conditions (unit-test only) (1.781953ms)
+✔ separate physical receiver validates map, zone, validity and timestamps; accepts optional RSSI (0.484911ms)
+✔ CSV retains cells safely; build is self-contained with no accidental HTML closing tags in script (2.961235ms)
+✔ Model 6 categories and label filters combine with aisle and bilingual search (3.95902ms)
+✔ Model 5 datasets still import and sample label facts are removed for team-supplied layouts (10.47932ms)
+✔ order import rejects malformed, cross-map, duplicate and unsupported preference data (0.888943ms)
+✔ driver order keeps exact quantities, flags label conflicts, and distinguishes pickup and exceptions (16.087326ms)
+✔ physical recorder checks scanner IDs against the selected trial mapping (3.536624ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 980.075255

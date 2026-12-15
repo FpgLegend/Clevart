@@ -1,0 +1,1032 @@
+{
+  "appVersion": "5.0.1",
+  "datasetId": "illustrative-lab-v5",
+  "mapFingerprint": "310ab403",
+  "provenance": "illustrative; inputs only, not measured outcomes",
+  "cases": {
+    "initial": [
+      {
+        "id": "I01",
+        "zoneId": "ENTRY",
+        "list": [
+          "bananas"
+        ],
+        "size": 1
+      },
+      {
+        "id": "I02",
+        "zoneId": "A",
+        "list": [
+          "oats"
+        ],
+        "size": 1
+      },
+      {
+        "id": "I03",
+        "zoneId": "B",
+        "list": [
+          "labneh"
+        ],
+        "size": 1
+      },
+      {
+        "id": "I04",
+        "zoneId": "C",
+        "list": [
+          "apples"
+        ],
+        "size": 1
+      },
+      {
+        "id": "I05",
+        "zoneId": "D",
+        "list": [
+          "lentils"
+        ],
+        "size": 1
+      },
+      {
+        "id": "I06",
+        "zoneId": "ENTRY",
+        "list": [
+          "tissues"
+        ],
+        "size": 1
+      },
+      {
+        "id": "I07",
+        "zoneId": "A",
+        "list": [
+          "cucumber"
+        ],
+        "size": 1
+      },
+      {
+        "id": "I08",
+        "zoneId": "B",
+        "list": [
+          "olive-oil",
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples"
+        ],
+        "size": 5
+      },
+      {
+        "id": "I09",
+        "zoneId": "C",
+        "list": [
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils"
+        ],
+        "size": 5
+      },
+      {
+        "id": "I10",
+        "zoneId": "D",
+        "list": [
+          "tomatoes",
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues"
+        ],
+        "size": 5
+      },
+      {
+        "id": "I11",
+        "zoneId": "ENTRY",
+        "list": [
+          "milk",
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber"
+        ],
+        "size": 5
+      },
+      {
+        "id": "I12",
+        "zoneId": "A",
+        "list": [
+          "laundry-detergent",
+          "bananas",
+          "tomatoes",
+          "rice",
+          "olive-oil"
+        ],
+        "size": 5
+      },
+      {
+        "id": "I13",
+        "zoneId": "B",
+        "list": [
+          "oranges",
+          "oats",
+          "milk",
+          "butter",
+          "dish-soap"
+        ],
+        "size": 5
+      },
+      {
+        "id": "I14",
+        "zoneId": "C",
+        "list": [
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas",
+          "tomatoes"
+        ],
+        "size": 5
+      },
+      {
+        "id": "I15",
+        "zoneId": "D",
+        "list": [
+          "sponges",
+          "apples",
+          "oranges",
+          "oats",
+          "milk",
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas"
+        ],
+        "size": 15
+      },
+      {
+        "id": "I16",
+        "zoneId": "ENTRY",
+        "list": [
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas",
+          "tomatoes",
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples",
+          "oranges",
+          "oats"
+        ],
+        "size": 15
+      },
+      {
+        "id": "I17",
+        "zoneId": "A",
+        "list": [
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples",
+          "oranges",
+          "oats",
+          "milk",
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh"
+        ],
+        "size": 15
+      },
+      {
+        "id": "I18",
+        "zoneId": "B",
+        "list": [
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas",
+          "tomatoes",
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples"
+        ],
+        "size": 15
+      },
+      {
+        "id": "I19",
+        "zoneId": "C",
+        "list": [
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples",
+          "oranges",
+          "oats",
+          "milk",
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils"
+        ],
+        "size": 15
+      },
+      {
+        "id": "I20",
+        "zoneId": "D",
+        "list": [
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas",
+          "tomatoes",
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues"
+        ],
+        "size": 15
+      }
+    ],
+    "revised": [
+      {
+        "id": "R01",
+        "zoneId": "A",
+        "list": [
+          "bananas",
+          "pasta",
+          "apples"
+        ],
+        "action": "add",
+        "target": "cucumber",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R02",
+        "zoneId": "B",
+        "list": [
+          "pasta",
+          "bananas",
+          "apples"
+        ],
+        "action": "add",
+        "target": "cucumber",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R03",
+        "zoneId": "C",
+        "list": [
+          "milk",
+          "bananas",
+          "apples"
+        ],
+        "action": "add",
+        "target": "cucumber",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R04",
+        "zoneId": "D",
+        "list": [
+          "tissues",
+          "bananas",
+          "apples"
+        ],
+        "action": "add",
+        "target": "cucumber",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R05",
+        "zoneId": "A",
+        "list": [
+          "bananas",
+          "pasta",
+          "apples"
+        ],
+        "action": "remove",
+        "target": "bananas",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R06",
+        "zoneId": "B",
+        "list": [
+          "pasta",
+          "bananas",
+          "apples"
+        ],
+        "action": "remove",
+        "target": "pasta",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R07",
+        "zoneId": "C",
+        "list": [
+          "milk",
+          "bananas",
+          "apples"
+        ],
+        "action": "remove",
+        "target": "milk",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R08",
+        "zoneId": "D",
+        "list": [
+          "tissues",
+          "bananas",
+          "apples"
+        ],
+        "action": "collect",
+        "target": "tissues",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R09",
+        "zoneId": "A",
+        "list": [
+          "bananas",
+          "pasta",
+          "apples"
+        ],
+        "action": "collect",
+        "target": "bananas",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R10",
+        "zoneId": "B",
+        "list": [
+          "pasta",
+          "bananas",
+          "apples"
+        ],
+        "action": "collect",
+        "target": "pasta",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R11",
+        "zoneId": "C",
+        "list": [
+          "milk",
+          "bananas",
+          "apples"
+        ],
+        "action": "skip",
+        "target": "milk",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R12",
+        "zoneId": "D",
+        "list": [
+          "tissues",
+          "bananas",
+          "apples"
+        ],
+        "action": "skip",
+        "target": "tissues",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R13",
+        "zoneId": "A",
+        "list": [
+          "bananas",
+          "pasta",
+          "apples"
+        ],
+        "action": "skip",
+        "target": "bananas",
+        "departureTo": null,
+        "setup": null
+      },
+      {
+        "id": "R14",
+        "zoneId": "B",
+        "list": [
+          "pasta",
+          "bananas",
+          "apples"
+        ],
+        "action": "resume",
+        "target": "pasta",
+        "departureTo": null,
+        "setup": "skip"
+      },
+      {
+        "id": "R15",
+        "zoneId": "C",
+        "list": [
+          "milk",
+          "bananas",
+          "apples"
+        ],
+        "action": "resume",
+        "target": "milk",
+        "departureTo": null,
+        "setup": "skip"
+      },
+      {
+        "id": "R16",
+        "zoneId": "D",
+        "list": [
+          "tissues",
+          "bananas",
+          "apples"
+        ],
+        "action": "resume",
+        "target": "tissues",
+        "departureTo": null,
+        "setup": "skip"
+      },
+      {
+        "id": "R17",
+        "zoneId": "A",
+        "list": [
+          "bananas"
+        ],
+        "action": "departure",
+        "target": "bananas",
+        "departureTo": "C",
+        "setup": null
+      },
+      {
+        "id": "R18",
+        "zoneId": "B",
+        "list": [
+          "pasta"
+        ],
+        "action": "departure",
+        "target": "pasta",
+        "departureTo": "D",
+        "setup": null
+      },
+      {
+        "id": "R19",
+        "zoneId": "C",
+        "list": [
+          "milk"
+        ],
+        "action": "departure",
+        "target": "milk",
+        "departureTo": "A",
+        "setup": null
+      },
+      {
+        "id": "R20",
+        "zoneId": "D",
+        "list": [
+          "tissues"
+        ],
+        "action": "departure",
+        "target": "tissues",
+        "departureTo": "B",
+        "setup": null
+      }
+    ],
+    "loss": [
+      {
+        "id": "L01",
+        "zoneId": "A",
+        "recoverZone": "B",
+        "list": [
+          "bananas",
+          "oats"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L02",
+        "zoneId": "B",
+        "recoverZone": "C",
+        "list": [
+          "tomatoes",
+          "milk"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L03",
+        "zoneId": "C",
+        "recoverZone": "D",
+        "list": [
+          "rice",
+          "butter"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L04",
+        "zoneId": "D",
+        "recoverZone": "A",
+        "list": [
+          "olive-oil",
+          "dish-soap"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L05",
+        "zoneId": "A",
+        "recoverZone": "B",
+        "list": [
+          "cheese",
+          "paper-towels"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L06",
+        "zoneId": "B",
+        "recoverZone": "C",
+        "list": [
+          "tissues",
+          "cucumber"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L07",
+        "zoneId": "C",
+        "recoverZone": "D",
+        "list": [
+          "sponges",
+          "pasta"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L08",
+        "zoneId": "D",
+        "recoverZone": "A",
+        "list": [
+          "apples",
+          "lentils"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L09",
+        "zoneId": "A",
+        "recoverZone": "B",
+        "list": [
+          "oranges",
+          "yogurt"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L10",
+        "zoneId": "B",
+        "recoverZone": "C",
+        "list": [
+          "oats",
+          "labneh"
+        ],
+        "action": "invalid"
+      },
+      {
+        "id": "L11",
+        "zoneId": "C",
+        "recoverZone": "D",
+        "list": [
+          "milk",
+          "laundry-detergent"
+        ],
+        "action": "stopped"
+      },
+      {
+        "id": "L12",
+        "zoneId": "D",
+        "recoverZone": "A",
+        "list": [
+          "butter",
+          "bananas"
+        ],
+        "action": "stopped"
+      },
+      {
+        "id": "L13",
+        "zoneId": "A",
+        "recoverZone": "B",
+        "list": [
+          "dish-soap",
+          "tomatoes"
+        ],
+        "action": "stopped"
+      },
+      {
+        "id": "L14",
+        "zoneId": "B",
+        "recoverZone": "C",
+        "list": [
+          "paper-towels",
+          "rice"
+        ],
+        "action": "stopped"
+      },
+      {
+        "id": "L15",
+        "zoneId": "C",
+        "recoverZone": "D",
+        "list": [
+          "cucumber",
+          "olive-oil"
+        ],
+        "action": "stopped"
+      },
+      {
+        "id": "L16",
+        "zoneId": "D",
+        "recoverZone": "A",
+        "list": [
+          "pasta",
+          "cheese"
+        ],
+        "action": "stopped"
+      },
+      {
+        "id": "L17",
+        "zoneId": "A",
+        "recoverZone": "B",
+        "list": [
+          "lentils",
+          "tissues"
+        ],
+        "action": "stopped"
+      },
+      {
+        "id": "L18",
+        "zoneId": "B",
+        "recoverZone": "C",
+        "list": [
+          "yogurt",
+          "sponges"
+        ],
+        "action": "stopped"
+      },
+      {
+        "id": "L19",
+        "zoneId": "C",
+        "recoverZone": "D",
+        "list": [
+          "labneh",
+          "apples"
+        ],
+        "action": "stopped"
+      },
+      {
+        "id": "L20",
+        "zoneId": "D",
+        "recoverZone": "A",
+        "list": [
+          "laundry-detergent",
+          "oranges"
+        ],
+        "action": "stopped"
+      }
+    ],
+    "quality": [
+      {
+        "id": "Q01",
+        "zoneId": "ENTRY",
+        "list": [
+          "bananas"
+        ],
+        "size": 1,
+        "sourceCase": "I01"
+      },
+      {
+        "id": "Q02",
+        "zoneId": "A",
+        "list": [
+          "oats"
+        ],
+        "size": 1,
+        "sourceCase": "I02"
+      },
+      {
+        "id": "Q03",
+        "zoneId": "B",
+        "list": [
+          "labneh"
+        ],
+        "size": 1,
+        "sourceCase": "I03"
+      },
+      {
+        "id": "Q04",
+        "zoneId": "C",
+        "list": [
+          "apples"
+        ],
+        "size": 1,
+        "sourceCase": "I04"
+      },
+      {
+        "id": "Q05",
+        "zoneId": "D",
+        "list": [
+          "lentils"
+        ],
+        "size": 1,
+        "sourceCase": "I05"
+      },
+      {
+        "id": "Q06",
+        "zoneId": "ENTRY",
+        "list": [
+          "tissues"
+        ],
+        "size": 1,
+        "sourceCase": "I06"
+      },
+      {
+        "id": "Q07",
+        "zoneId": "A",
+        "list": [
+          "cucumber"
+        ],
+        "size": 1,
+        "sourceCase": "I07"
+      },
+      {
+        "id": "Q08",
+        "zoneId": "B",
+        "list": [
+          "olive-oil",
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples"
+        ],
+        "size": 5,
+        "sourceCase": "I08"
+      },
+      {
+        "id": "Q09",
+        "zoneId": "C",
+        "list": [
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils"
+        ],
+        "size": 5,
+        "sourceCase": "I09"
+      },
+      {
+        "id": "Q10",
+        "zoneId": "D",
+        "list": [
+          "tomatoes",
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues"
+        ],
+        "size": 5,
+        "sourceCase": "I10"
+      },
+      {
+        "id": "Q11",
+        "zoneId": "ENTRY",
+        "list": [
+          "milk",
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber"
+        ],
+        "size": 5,
+        "sourceCase": "I11"
+      },
+      {
+        "id": "Q12",
+        "zoneId": "A",
+        "list": [
+          "laundry-detergent",
+          "bananas",
+          "tomatoes",
+          "rice",
+          "olive-oil"
+        ],
+        "size": 5,
+        "sourceCase": "I12"
+      },
+      {
+        "id": "Q13",
+        "zoneId": "B",
+        "list": [
+          "oranges",
+          "oats",
+          "milk",
+          "butter",
+          "dish-soap"
+        ],
+        "size": 5,
+        "sourceCase": "I13"
+      },
+      {
+        "id": "Q14",
+        "zoneId": "C",
+        "list": [
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas",
+          "tomatoes"
+        ],
+        "size": 5,
+        "sourceCase": "I14"
+      },
+      {
+        "id": "Q15",
+        "zoneId": "D",
+        "list": [
+          "sponges",
+          "apples",
+          "oranges",
+          "oats",
+          "milk",
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas"
+        ],
+        "size": 15,
+        "sourceCase": "I15"
+      },
+      {
+        "id": "Q16",
+        "zoneId": "ENTRY",
+        "list": [
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas",
+          "tomatoes",
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples",
+          "oranges",
+          "oats"
+        ],
+        "size": 15,
+        "sourceCase": "I16"
+      },
+      {
+        "id": "Q17",
+        "zoneId": "A",
+        "list": [
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples",
+          "oranges",
+          "oats",
+          "milk",
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh"
+        ],
+        "size": 15,
+        "sourceCase": "I17"
+      },
+      {
+        "id": "Q18",
+        "zoneId": "B",
+        "list": [
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas",
+          "tomatoes",
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples"
+        ],
+        "size": 15,
+        "sourceCase": "I18"
+      },
+      {
+        "id": "Q19",
+        "zoneId": "C",
+        "list": [
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues",
+          "sponges",
+          "apples",
+          "oranges",
+          "oats",
+          "milk",
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils"
+        ],
+        "size": 15,
+        "sourceCase": "I19"
+      },
+      {
+        "id": "Q20",
+        "zoneId": "D",
+        "list": [
+          "butter",
+          "dish-soap",
+          "paper-towels",
+          "cucumber",
+          "pasta",
+          "lentils",
+          "yogurt",
+          "labneh",
+          "laundry-detergent",
+          "bananas",
+          "tomatoes",
+          "rice",
+          "olive-oil",
+          "cheese",
+          "tissues"
+        ],
+        "size": 15,
+        "sourceCase": "I20"
+      }
+    ]
+  }
+}

@@ -1,5 +1,15 @@
 # Clevart – Smart Shopping Cart Navigation System
 
+## Model 6 demo
+
+Model 6 is the Android and browser prototype shown in the CpE 494 final presentation.
+
+- [Application source and build guide](app/model-6/README.md)
+- [Android APK](app/model-6/Clevart_Model_6.apk) and [browser app](app/model-6/index.html). Download the HTML file and open it in a browser.
+- [Original Git bundle](app/model-6/Clevart_Model_6_source.bundle) and [release details](app/model-6/VERSION.txt).
+
+The original demo source commit is `425357793bb5439c1edce73e42bc9f0e5b924f8f`. The Git bundle preserves that commit and its `model-6.0.0` tag. The application source is available in `app/model-6/`.
+
 ## Project Overview
 Clevart is a smart shopping cart system designed to improve the supermarket shopping experience.
 

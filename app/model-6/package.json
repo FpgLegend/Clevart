@@ -1,0 +1,1 @@
+{"name":"clevart-model-6","version":"6.0.0","private":true,"description":"Clevart CpE-494 Option C offline engineering prototype","scripts":{"build":"node build.mjs","test":"node --test test/*.test.cjs"}}

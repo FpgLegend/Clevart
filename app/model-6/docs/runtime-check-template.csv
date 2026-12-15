@@ -1,0 +1,2 @@
+trial_id,device_model,android_version,app_version,map_id,scanner_settings,start_local_time,end_local_time,elapsed_minutes,start_battery_percent,end_battery_percent,foreground_scan_continuous,interruptions_or_errors,actual_notes,scope
+,,,,,,,,,,,,,,preliminary_30min_not_2h

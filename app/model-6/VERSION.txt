@@ -1,0 +1,12 @@
+Clevart Model 6 / 6.0.0
+Source commit 425357793bb5439c1edce73e42bc9f0e5b924f8f
+Source branch model6
+Release tag model-6.0.0
+Baseline tag model-5.0.1
+APK SHA-256 1576b3f48f0936aa0de38a9868d9f6ff3bfc006bb28eb80e39e1712724ea8d0c
+HTML SHA-256 ef44ff37f3ec66f25db86aa64327cf26a5b43617e50cdaa006406a662f1e0661
+
+Restore source history with
+git clone -b model6 Clevart_Model_6_source.bundle Clevart_Model_6_repo
+
+The Android APK is signed for development testing.

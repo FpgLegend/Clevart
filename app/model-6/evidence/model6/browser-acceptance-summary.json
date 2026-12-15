@@ -1,0 +1,42 @@
+{
+  "appVersion": "6.0.0",
+  "status": "completed",
+  "environment": {
+    "target": "development browser",
+    "device": "Development workstation, Chromium headless 131",
+    "os": "Linux",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.6778.85 Safari/537.36",
+    "viewport": {
+      "width": 1366,
+      "height": 950
+    },
+    "timing": "visible DOM/canvas + first animation frame followed by a task; paint opportunity proxy, elapsed monotonic clock"
+  },
+  "datasetId": "illustrative-lab-v5",
+  "mapFingerprint": "8867c210",
+  "groups": {
+    "AC1 initial": {
+      "total": 20,
+      "passed": 20,
+      "worstMs": 89.9000000001397
+    },
+    "AC1 revised": {
+      "total": 20,
+      "passed": 20,
+      "worstMs": 50.300000000046566
+    },
+    "AC3 loss": {
+      "total": 20,
+      "passed": 20,
+      "worstMs": 61.1999999997206
+    },
+    "AC4 quality": {
+      "total": 20,
+      "passed": 20,
+      "worstMs": 76.3000000002794
+    }
+  },
+  "caseCount": 80,
+  "runtimeMs": 68399,
+  "pageErrors": []
+}
