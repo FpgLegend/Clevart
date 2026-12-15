@@ -10,6 +10,10 @@ Model 6 is the Android and browser prototype shown in the CpE 494 final presenta
 
 The original demo source commit is `425357793bb5439c1edce73e42bc9f0e5b924f8f`. The Git bundle preserves that commit and its `model-6.0.0` tag. The application source is available in `app/model-6/`.
 
+## Project documents
+
+The [Clevart project documents](docs/README.md) include the public project abstract, requirements, design decisions, diagrams, operating manual, test plan, and screenshots.
+
 ## Project Overview
 Clevart is a smart shopping cart system designed to improve the supermarket shopping experience.
 
